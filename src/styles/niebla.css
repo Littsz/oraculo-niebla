@@ -1,0 +1,26 @@
+.niebla {
+  position: fixed;
+  inset: -20%;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 40% 30% at 20% 30%, rgb(160 180 170 / 0.12), transparent 70%),
+    radial-gradient(ellipse 50% 35% at 75% 60%, rgb(160 180 170 / 0.09), transparent 70%),
+    radial-gradient(ellipse 35% 25% at 50% 85%, rgb(160 180 170 / 0.12), transparent 70%);
+  animation: deriva 40s ease-in-out infinite alternate;
+}
+
+@keyframes deriva {
+  from {
+    transform: translate3d(-4%, 0, 0) scale(1);
+  }
+  to {
+    transform: translate3d(4%, -3%, 0) scale(1.1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .niebla {
+    animation: none;
+  }
+}

@@ -1,0 +1,54 @@
+.pregunta {
+  min-width: 0;
+  margin: 0 0 16px;
+}
+
+.pregunta legend {
+  padding: 0 8px;
+  font-weight: 600;
+  color: var(--ambar);
+}
+
+.opcion {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.opcion:hover {
+  border-color: var(--acento-claro);
+}
+
+.opcion:has(input:checked) {
+  border-color: var(--acento);
+  background: color-mix(in oklab, var(--acento) 18%, transparent);
+}
+
+.opcion input {
+  accent-color: var(--acento);
+}
+
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: var(--acento);
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: var(--acento-claro);
+}
+
+button:disabled {
+  background: var(--borde);
+  color: var(--texto-suave);
+  cursor: not-allowed;
+}
