@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 import Emblema from "./Emblema";
+import Estadisticas from "./Estadisticas";
 
-function CartaResultado({ resultado, onReiniciar }) {
+function CartaResultado({ resultado, registrada, onReiniciar }) {
   const [volteada, setVolteada] = useState(false);
   const { personaje, afinidad } = resultado.ganador;
 
@@ -46,6 +47,8 @@ function CartaResultado({ resultado, onReiniciar }) {
           ))}
         </ol>
       </div>
+
+      <Estadisticas listo={registrada} actual={personaje.id} />
 
       <button onClick={onReiniciar}>Volver a consultar</button>
     </section>

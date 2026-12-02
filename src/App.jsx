@@ -8,8 +8,16 @@ import { useFormulario } from "./hooks/useFormulario";
 import { useTema } from "./hooks/useTema";
 
 function App() {
-  const { preguntas, respuestas, resultado, completo, responder, consultar, reiniciar } =
-    useFormulario();
+  const {
+    preguntas,
+    respuestas,
+    resultado,
+    registrada,
+    completo,
+    responder,
+    consultar,
+    reiniciar,
+  } = useFormulario();
   const { tema, alternar } = useTema();
 
   const progreso = Object.keys(respuestas).length / preguntas.length;
@@ -41,7 +49,7 @@ function App() {
         </header>
 
         {resultado ? (
-          <CartaResultado resultado={resultado} onReiniciar={reiniciar} />
+          <CartaResultado resultado={resultado} registrada={registrada} onReiniciar={reiniciar} />
         ) : (
           <Formulario
             preguntas={preguntas}

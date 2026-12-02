@@ -117,8 +117,55 @@
   color: var(--ambar);
 }
 
+/* Estadísticas del microservicio */
+.estadisticas {
+  margin-bottom: 16px;
+}
+
+.estadisticas h3 {
+  margin-top: 0;
+  font-size: 1rem;
+  color: var(--ambar);
+}
+
+.est-total {
+  margin: 0 0 12px;
+  font-size: 0.85rem;
+  color: var(--texto-suave);
+}
+
+.est-fila {
+  display: grid;
+  grid-template-columns: 9rem 1fr 2rem;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+  font-size: 0.85rem;
+}
+
+.est-actual .est-nombre {
+  font-weight: 700;
+  color: var(--ambar);
+}
+
+.est-barra {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--borde);
+  overflow: hidden;
+}
+
+.est-relleno {
+  height: 100%;
+  transition: width 0.6s ease;
+}
+
+.est-cifra {
+  text-align: right;
+}
 @media (prefers-reduced-motion: reduce) {
-  .carta {
+  .carta,
+  .est-relleno {
     transition: none;
   }
 }
